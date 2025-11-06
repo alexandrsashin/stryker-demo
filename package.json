@@ -1,0 +1,32 @@
+{
+  "name": "stryker-demo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest",
+    "test:run": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "stryker": "stryker run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alexandrsashin/stryker-demo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/alexandrsashin/stryker-demo/issues"
+  },
+  "homepage": "https://github.com/alexandrsashin/stryker-demo#readme",
+  "devDependencies": {
+    "@stryker-mutator/core": "^9.3.0",
+    "@stryker-mutator/vitest-runner": "^9.3.0",
+    "@types/node": "^24.10.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.7"
+  }
+}
